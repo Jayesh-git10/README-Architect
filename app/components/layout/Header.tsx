@@ -66,7 +66,7 @@ export const Header: React.FC<HeaderProps> = ({
             rel="noopener noreferrer"
             className="inline-flex h-9 items-center justify-center gap-1.5 rounded-md bg-indigo-50 px-3 text-xs font-semibold text-indigo-700 hover:bg-indigo-100 transition-colors dark:bg-indigo-950/30 dark:text-indigo-300 dark:hover:bg-indigo-950/70 border border-indigo-100 dark:border-indigo-900 select-none cursor-pointer"
           >
-            🚀 Build for Digital Heroes
+            🚀 Built for Digital Heroes
           </a>
 
           {/* Templates load dialog trigger */}
